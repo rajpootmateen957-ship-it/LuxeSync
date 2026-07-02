@@ -1,0 +1,41 @@
+export const theme = {
+  colors: {
+    teal: '#009FA2',
+    tealHover: '#007F82',
+    tealLight: '#E6F5F5',
+    navy: '#1A2D42',
+    navyLight: '#2C3E50',
+    navyDark: '#0F1E2E',
+    coral: '#FF7052',
+    coralHover: '#E05B3F',
+    coralLight: '#FFF0ED',
+    bgLight: '#F8FAFC',
+    bgLightGreen: '#F0F9FF',
+    border: '#E2E8F0',
+    textDark: '#1E293B',
+    textMuted: '#64748B',
+    textLight: '#94A3B8',
+    white: '#FFFFFF',
+    success: '#10B981',
+    warning: '#F59E0B',
+    shadows: {
+      sm: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+      md: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+      lg: '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+      xl: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+    },
+  },
+  fonts: {
+    inter: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+  },
+  shadows: {
+    sm: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+    md: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+    lg: '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+    xl: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+  },
+  transitions: {
+    all: 'all 0.2s cubic-bezier(0.4, 0, 0.2, 1)',
+    slow: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+  },
+};
