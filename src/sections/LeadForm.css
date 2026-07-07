@@ -1,0 +1,538 @@
+/* =============================================
+   LuxeSync Lead Form — Premium Redesign
+   ============================================= */
+
+/* ---- Section ---- */
+.lf-section {
+  min-height: 100vh;
+  padding: 80px 6%;
+  background: linear-gradient(165deg, #f0fdfa 0%, #ffffff 35%, #f8fafc 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative background blobs */
+.lf-section::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(13, 148, 136, 0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.lf-section::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -60px;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(249, 112, 102, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ---- Inner Container ---- */
+.lf-inner {
+  display: flex;
+  gap: 72px;
+  width: 100%;
+  max-width: 1200px;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- Columns ---- */
+.lf-left {
+  flex: 1.15;
+  min-width: 0;
+}
+
+.lf-right {
+  flex: 0.85;
+  min-width: 0;
+  position: sticky;
+  top: 40px;
+}
+
+/* ---- Badge ---- */
+.lf-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #ccfbf1, #e0f2fe);
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 50px;
+  margin-bottom: 28px;
+  letter-spacing: 0.2px;
+}
+
+/* ---- Heading ---- */
+.lf-heading {
+  font-size: 56px;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 0 0 24px 0;
+}
+
+.lf-heading-accent {
+  background: linear-gradient(135deg, #0d9488, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ---- Description ---- */
+.lf-desc {
+  font-size: 18px;
+  color: #475569;
+  line-height: 1.7;
+  margin: 0 0 36px 0;
+  max-width: 520px;
+}
+
+/* ---- Benefits ---- */
+.lf-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 44px;
+}
+
+.lf-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.lf-benefit-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0d9488, #14b8a6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+}
+
+.lf-benefit-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.lf-benefit-content strong {
+  font-size: 15px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.lf-benefit-content span {
+  font-size: 13.5px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+/* =============================================
+   IMAGE GALLERY
+   ============================================= */
+.lf-gallery {
+  display: flex;
+  gap: 14px;
+  height: 260px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.lf-gallery-main {
+  flex: 1.5;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.lf-gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.lf-gallery-main:hover img {
+  transform: scale(1.08);
+}
+
+.lf-gallery-stack {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lf-gallery-item {
+  flex: 1;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.lf-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.lf-gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* Image Caption */
+.lf-gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(15, 23, 42, 0.8));
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 24px 16px 14px;
+  letter-spacing: 0.3px;
+  pointer-events: none;
+}
+
+/* Image Fallback */
+.lf-img-fallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1e3a5f, #0f766e);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 40px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lf-img-fallback.sm {
+  font-size: 28px;
+}
+
+.lf-img-fallback span {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* =============================================
+   FORM CARD
+   ============================================= */
+.lf-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 24px;
+  padding: 44px 40px 36px;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.02),
+    0 12px 40px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.lf-card-header {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.lf-card-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.lf-card-sub {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ---- Form Fields ---- */
+.lf-field {
+  margin-bottom: 18px;
+}
+
+.lf-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 650;
+  color: #334155;
+  margin-bottom: 7px;
+}
+
+.lf-input,
+.lf-select {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  font-size: 15px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  background: #f8fafc;
+  transition: all 0.25s ease;
+}
+
+.lf-input:hover,
+.lf-select:hover {
+  border-color: #cbd5e1;
+  background: #ffffff;
+}
+
+.lf-input:focus,
+.lf-select:focus {
+  border-color: #0d9488;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.lf-input::placeholder {
+  color: #94a3b8;
+}
+
+.lf-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='%2394a3b8' viewBox='0 0 16 16'%3E%3Cpath d='M8 11.5L2.5 6h11L8 11.5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+}
+
+/* ---- Submit Button ---- */
+.lf-submit {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f97066, #ef4444);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.3);
+  transition: all 0.3s ease;
+  margin-top: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.lf-submit::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.lf-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.35);
+}
+
+.lf-submit:hover::before {
+  opacity: 1;
+}
+
+.lf-submit:active {
+  transform: translateY(0);
+}
+
+.lf-submit span {
+  position: relative;
+  z-index: 1;
+}
+
+.lf-terms {
+  font-size: 11.5px;
+  color: #94a3b8;
+  text-align: center;
+  margin: 16px 0 0 0;
+  line-height: 1.5;
+}
+
+/* =============================================
+   SUCCESS CARD
+   ============================================= */
+.lf-success {
+  background: #ffffff;
+  border: 2px solid #0d9488;
+  border-radius: 24px;
+  padding: 48px 36px;
+  text-align: center;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.02),
+    0 16px 50px rgba(13, 148, 136, 0.12);
+}
+
+.lf-success-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+  animation: bounce 0.6s ease;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-12px); }
+  60% { transform: translateY(-6px); }
+}
+
+.lf-success-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 10px 0;
+}
+
+.lf-success-text {
+  font-size: 15px;
+  color: #475569;
+  margin: 0 0 28px 0;
+  line-height: 1.6;
+}
+
+.lf-success-box {
+  background: linear-gradient(135deg, #f0fdfa, #ecfdf5);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: left;
+}
+
+.lf-success-box strong {
+  display: block;
+  font-size: 14px;
+  color: #0f766e;
+  margin-bottom: 6px;
+}
+
+.lf-success-box p {
+  font-size: 13.5px;
+  color: #475569;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 1024px) {
+  .lf-heading {
+    font-size: 44px;
+  }
+
+  .lf-inner {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .lf-section {
+    padding: 48px 5%;
+    min-height: auto;
+    align-items: flex-start;
+  }
+
+  .lf-inner {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .lf-heading {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .lf-desc {
+    font-size: 16px;
+  }
+
+  .lf-gallery {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .lf-gallery-main {
+    height: 220px;
+    flex: none;
+  }
+
+  .lf-gallery-stack {
+    flex-direction: row;
+    height: 160px;
+  }
+
+  .lf-card {
+    padding: 32px 24px 28px;
+    border-radius: 20px;
+  }
+
+  .lf-right {
+    position: static;
+  }
+}
+
+@media (max-width: 480px) {
+  .lf-heading {
+    font-size: 30px;
+  }
+
+  .lf-gallery-stack {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .lf-gallery-item {
+    height: 150px;
+  }
+
+  .lf-card {
+    padding: 28px 20px 24px;
+  }
+
+  .lf-badge {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+}

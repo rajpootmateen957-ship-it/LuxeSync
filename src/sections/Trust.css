@@ -1,0 +1,342 @@
+/* ========================================
+   TRUST SECTION
+======================================== */
+.trust-section {
+  padding: 100px 5% 80px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 50%, #FFFFFF 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.trust-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #E2E8F0, transparent);
+}
+
+.trust-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+.trust-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 137, 123, 0.08);
+  border: 1px solid rgba(0, 137, 123, 0.15);
+  color: #00897B;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.trust-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #94A3B8;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* ========================================
+   MARQUEE LOGOS
+======================================== */
+.trust-marquee-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 64px;
+}
+
+.trust-marquee-wrap::before,
+.trust-marquee-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.trust-marquee-wrap::before {
+  left: 0;
+  background: linear-gradient(90deg, #FFFFFF, transparent);
+}
+
+.trust-marquee-wrap::after {
+  right: 0;
+  background: linear-gradient(270deg, #FFFFFF, transparent);
+}
+
+.trust-marquee {
+  display: flex;
+  width: max-content;
+  animation: trustScroll 30s linear infinite;
+}
+
+.trust-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes trustScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.trust-logo-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  padding: 14px 28px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #475569;
+  margin-right: 20px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.trust-logo-pill:hover {
+  border-color: #00897B;
+  color: #00897B;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 137, 123, 0.1);
+}
+
+.trust-logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   TESTIMONIAL CARDS
+======================================== */
+.trust-testimonials {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.trust-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 32px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.trust-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #00897B, #00695C);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.trust-card:hover::before {
+  transform: scaleX(1);
+}
+
+.trust-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  border-color: #CBD5E1;
+}
+
+.trust-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.trust-stars svg {
+  width: 18px;
+  height: 18px;
+  color: #F59E0B;
+  fill: #F59E0B;
+}
+
+.trust-quote {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+
+.trust-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.trust-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00897B 0%, #00695C 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.trust-author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.trust-author-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1A2332;
+}
+
+.trust-author-role {
+  font-size: 13px;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+/* ========================================
+   RATING BAR
+======================================== */
+.trust-rating-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 48px;
+  padding: 24px;
+  background: linear-gradient(135deg, #F8FAFC 0%, #F1F5F9 100%);
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  flex-wrap: wrap;
+}
+
+.trust-rating-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trust-rating-logo {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1A2332;
+  letter-spacing: -0.5px;
+}
+
+.trust-rating-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.trust-rating-stars svg {
+  width: 14px;
+  height: 14px;
+  color: #F59E0B;
+  fill: #F59E0B;
+}
+
+.trust-rating-score {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1A2332;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+@media (max-width: 1024px) {
+  .trust-testimonials {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .trust-section {
+    padding: 64px 4% 48px;
+  }
+
+  .trust-title {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+  }
+
+  .trust-testimonials {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .trust-card {
+    padding: 24px;
+  }
+
+  .trust-logo-pill {
+    padding: 12px 20px;
+    font-size: 14px;
+    margin-right: 16px;
+  }
+
+  .trust-logo-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+
+  .trust-rating-bar {
+    gap: 20px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .trust-rating-bar {
+    flex-direction: column;
+    gap: 16px;
+  }
+}

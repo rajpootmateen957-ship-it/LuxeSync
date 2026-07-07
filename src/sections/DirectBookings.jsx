@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { theme } from './theme';
+import { theme } from '../styles/theme';
 
 export default function DirectBookings() {
   const [nights, setNights] = useState(3);
@@ -25,7 +25,7 @@ export default function DirectBookings() {
 
   const directTotal = currentRate.directRate * nights;
   const directCommission = 0; // 0% commission
-  const directNetRevenue = directTotal; // 100% of guest payment
+  const directNetRevenue = directTotal; 
 
   const hotelProfitDifference = directNetRevenue - otaNetRevenue;
   const guestSavings = otaTotal - directTotal;
